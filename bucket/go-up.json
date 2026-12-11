@@ -1,0 +1,22 @@
+{
+    "version": "0.1.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/odinnordico/go-up/releases/download/v0.1.0/go-up_0.1.0_windows_amd64.zip",
+            "bin": [
+                "go-up.exe"
+            ],
+            "hash": "d21d7f5fb4d4b237ea28d1638243b95811c026291a0fc400f6f95a6ed359890b"
+        },
+        "arm64": {
+            "url": "https://github.com/odinnordico/go-up/releases/download/v0.1.0/go-up_0.1.0_windows_arm64.zip",
+            "bin": [
+                "go-up.exe"
+            ],
+            "hash": "97bf03bdd53eba20851bc0a15768a6e7a4cba5dafdadf687f6f11fdabbbbdac1"
+        }
+    },
+    "homepage": "https://github.com/odinnordico/go-up",
+    "license": "Apache-2.0",
+    "description": "Checks the official Go releases and installs or updates Go"
+}
